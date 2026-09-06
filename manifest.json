@@ -1,8 +1,8 @@
 {
-  "name": "X to XCancel Redirect",
+  "name": "X -> Nitter",
   "version": "1.0",
   "manifest_version": 3,
-  "description": "Redirects x.com requests to xcancel.com",
+  "description": "Redirect x.com to nitter equivalent",
   "declarative_net_request": {
     "rule_resources": [
       {
@@ -20,7 +20,7 @@
   ],
   "browser_specific_settings": {
     "gecko": {
-      "id": "@x_to_xcancel_redirect",
+      "id": "@redirect",
       "data_collection_permissions": {
         "required": ["none"]
       }
